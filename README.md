@@ -15,6 +15,7 @@ A responsive personal portfolio website designed to introduce a developer, showc
 - HTML
 - CSS
 - JavaScript
+- bootsrap
 
 ## Getting Started
 
